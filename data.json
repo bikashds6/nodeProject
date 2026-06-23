@@ -1,0 +1,54 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Rahul Sharma",
+            "age": 20,
+            "gender": "Male",
+            "email": "rahul.sharma@example.com",
+            "course": "Computer Science",
+            "year": 3,
+            "grade": "A"
+        },
+        {
+            "id": 2,
+            "name": "Priya Singh",
+            "age": 21,
+            "gender": "Female",
+            "email": "priya.singh@example.com",
+            "course": "Electronics",
+            "year": 4,
+            "grade": "A+"
+        },
+        {
+            "id": 3,
+            "name": "Amit Kumar",
+            "age": 19,
+            "gender": "Male",
+            "email": "amit.kumar@example.com",
+            "course": "Mechanical Engineering",
+            "year": 2,
+            "grade": "B+"
+        },
+        {
+            "id": 4,
+            "name": "Sneha Roy",
+            "age": 22,
+            "gender": "Female",
+            "email": "sneha.roy@example.com",
+            "course": "Information Technology",
+            "year": 4,
+            "grade": "A"
+        },
+        {
+            "id": 5,
+            "name": "Arjun Das",
+            "age": 20,
+            "gender": "Male",
+            "email": "arjun.das@example.com",
+            "course": "Data Science",
+            "year": 3,
+            "grade": "A-"
+        }
+    ]
+}
